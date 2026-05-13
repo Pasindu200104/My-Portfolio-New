@@ -4,6 +4,7 @@ import linkedinIcon from "../assets/icons8-linkedin-100(1).png";
 import facebookIcon from "../assets/icons8-facebook-100(2).png";
 import instagramIcon from "../assets/icons8-instagram-100(2).png";
 import pasinduImage from "../assets/Pasindu.png";
+import cvPdf from "../assets/My CV ORG.pdf";
 
 export default function Hero() {
   const [visible, setVisible] = useState(false);
@@ -140,7 +141,8 @@ export default function Hero() {
         {/* CTA Buttons */}
         <div className="flex gap-4 flex-wrap justify-center">
           <a
-            href="/cv.pdf"
+            href={cvPdf}
+            download="Pasindu_Dilshan_CV.pdf"
             className="flex items-center gap-2 px-6 py-3 bg-red-600 hover:bg-red-700 text-white text-sm font-bold tracking-widest uppercase transition-all duration-300 shadow-lg shadow-red-900/40 hover:shadow-red-900/60 hover:-translate-y-0.5"
           >
             <span>↓</span> Download CV

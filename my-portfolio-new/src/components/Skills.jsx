@@ -1,18 +1,32 @@
+import htmlIcon from "../assets/icons8-html-100(3).png";
+import cssIcon from "../assets/icons8-css-100(1).png";
+import jsIcon from "../assets/icons8-javascript-100.png";
+import reactIcon from "../assets/icons8-react-100(1).png";
+import phpIcon from "../assets/icons8-php-100(1).png";
+import bootstrapIcon from "../assets/icons8-bootstrap-100(1).png";
+import tailwindIcon from "../assets/icons8-tailwind-css-100(1).png";
+import mysqlIcon from "../assets/icons8-mysql-100(1).png";
+import mongoIcon from "../assets/icons8-mongo-db-100.png";
+import nodeIcon from "../assets/icons8-nodejs-100(1).png";
+import githubIcon from "../assets/icons8-github-100(3).png";
+import figmaIcon from "../assets/icons8-figma-100(1).png";
+import photoshopIcon from "../assets/icons8-photoshop-100(1).png";
+
 const skills = [
-  { name: "HTML", icon: "🌐", level: 95 },
-  { name: "CSS", icon: "🎨", level: 90 },
-  { name: "JavaScript", icon: "⚡", level: 88 },
-  { name: "React", icon: "⚛️", level: 85 },
-  { name: "PHP", icon: "🐘", level: 75 },
-  { name: "React Native", icon: "📱", level: 78 },
-  { name: "Bootstrap", icon: "🅱️", level: 85 },
-  { name: "Tailwind", icon: "💨", level: 90 },
-  { name: "MySQL", icon: "🗄️", level: 80 },
-  { name: "MongoDB", icon: "🍃", level: 72 },
-  { name: "Node.js", icon: "🟩", level: 75 },
-  { name: "GitHub", icon: "🐙", level: 88 },
-  { name: "Figma", icon: "✏️", level: 82 },
-  { name: "Photoshop", icon: "🖼️", level: 70 },
+  { name: "HTML", icon: htmlIcon, level: 95 },
+  { name: "CSS", icon: cssIcon, level: 90 },
+  { name: "JavaScript", icon: jsIcon, level: 88 },
+  { name: "React", icon: reactIcon, level: 85 },
+  { name: "PHP", icon: phpIcon, level: 75 },
+  { name: "React Native", icon: reactIcon, level: 78 },
+  { name: "Bootstrap", icon: bootstrapIcon, level: 85 },
+  { name: "Tailwind", icon: tailwindIcon, level: 90 },
+  { name: "MySQL", icon: mysqlIcon, level: 80 },
+  { name: "MongoDB", icon: mongoIcon, level: 72 },
+  { name: "Node.js", icon: nodeIcon, level: 75 },
+  { name: "GitHub", icon: githubIcon, level: 88 },
+  { name: "Figma", icon: figmaIcon, level: 82 },
+  { name: "Photoshop", icon: photoshopIcon, level: 70 },
 ];
 
 export default function Skills() {
@@ -53,7 +67,7 @@ export default function Skills() {
               <div className="absolute top-0 left-0 w-3 h-3 border-t border-l border-red-600/0 group-hover:border-red-600/80 transition-all duration-300" />
               <div className="absolute bottom-0 right-0 w-3 h-3 border-b border-r border-red-600/0 group-hover:border-red-600/80 transition-all duration-300" />
 
-              <span className="text-3xl">{skill.icon}</span>
+              <img src={skill.icon} alt={skill.name} className="w-12 h-12" />
               <span className="text-gray-300 group-hover:text-white text-xs font-bold tracking-widest uppercase transition-colors duration-300">
                 {skill.name}
               </span>
